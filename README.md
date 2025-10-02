@@ -1,7 +1,6 @@
 <!DOCTPYE html>
 <html>
     <head>
-        <title>Yo its me</title>
     </head>
     <body>
         <h1>My information</h1>
