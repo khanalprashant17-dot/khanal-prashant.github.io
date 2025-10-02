@@ -1,2 +1,13 @@
-# khanal-prashant.github.io
-I am Prashant khanal. I am from Nepal. I am 20 year old nigg. I am IT student so, I can design website and I can design you in crazy way if you are girl . For more information about me and my work you can contact me through the link given below. Do check-it-out guyz..
+<!DOCTPYE html>
+<html>
+    <head>
+        <title>Yo its me</title>
+    </head>
+    <body>
+        <h1>My information</h1>
+        <p>👤 Name: Prashant khanal</p>
+        <p>📧 Email:khanalprashant@gmail.com</p>
+        <p>📞 Phone: 980-I know I am hero</p>
+        <p>🏠 Address: Tumharya dil meh 🫠</p>
+    </body>
+</html>
